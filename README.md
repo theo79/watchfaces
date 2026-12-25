@@ -2,6 +2,19 @@
 
 A collection of free, minimalist, and functional custom watchfaces built for the **Amazfit Bip 6** (Zepp OS 3.0+, 390×450 AMOLED).
 
+## Supported Devices
+
+Built for **Amazfit Bip 6**, and also compatible with other 390×450 Zepp OS square models:
+- Amazfit Bip 6
+- Amazfit Active
+- Amazfit Active 2 (Square)
+- Amazfit Active 2 NFC (Square)
+- Amazfit Cheetah (Square)
+- Amazfit GTS 3
+- Amazfit GTS 4
+- Amazfit GTS 4 mini (new)
+- Rome *(Zepp OS 390×450 device)*
+
 ## Watchfaces
 
 | Preview | Name | Description |
@@ -27,4 +40,4 @@ If you like these watchfaces, consider giving this repository a ⭐ star on GitH
 
 All watchfaces are 100% free and open source. If you'd like to support future designs, you can buy me a coffee here:
 
-☕ **https://ko-fi.com/theo79**
+☕ **[https://ko-fi.com/theo79](https://ko-fi.com/theo79)**
