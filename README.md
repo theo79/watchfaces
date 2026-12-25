@@ -1,4 +1,4 @@
-# Amazfit Bip 6 Watchfaces
+# Amazfit Watchfaces
 
 A collection of free, minimalist, and functional custom watchfaces built for the **Amazfit Bip 6** (Zepp OS 3.0+, 390×450 AMOLED).
 
