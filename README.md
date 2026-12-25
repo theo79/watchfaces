@@ -42,4 +42,4 @@ All watchfaces are 100% free and open source. If you'd like to support future de
 
 ☕ **[https://ko-fi.com/theo79](https://ko-fi.com/theo79)**
 
-projects.theo79@gail.com
+projects.theo79@gmail.com
