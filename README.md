@@ -1,10 +1,10 @@
-﻿# Amazfit Watchfaces
+# Amazfit Watchfaces
 
-A collection of free, minimalist, and functional custom watchfaces built for the **Amazfit Bip 6** (Zepp OS 3.0+, 390Ã—450 AMOLED).
+A collection of free, minimalist, and functional custom watchfaces built for the **Amazfit Bip 6** (Zepp OS 3.0+, 390×450 AMOLED).
 
 ## Supported Devices
 
-Built for **Amazfit Bip 6**, and also compatible with other 390Ã—450 Zepp OS square models:
+Built for **Amazfit Bip 6**, and also compatible with other 390×450 Zepp OS square models:
 - Amazfit Bip 6
 - Amazfit Active
 - Amazfit Active 2 (Square)
@@ -13,7 +13,7 @@ Built for **Amazfit Bip 6**, and also compatible with other 390Ã—450 Zepp OS 
 - Amazfit GTS 3
 - Amazfit GTS 4
 - Amazfit GTS 4 mini (new)
-- Rome *(Zepp OS 390Ã—450 device)*
+- Rome *(Zepp OS 390×450 device)*
 
 ## Watchfaces
 
@@ -23,7 +23,6 @@ Built for **Amazfit Bip 6**, and also compatible with other 390Ã—450 Zepp OS 
 | <img src="zepp-chrono/assets/icon.png" width="140"> | **Ivory Chrono-theta** | Warm off-white minimalist analog chronograph with charcoal subdials for live temperature, day/date, and daily steps. |
 | <img src="field-pilot/assets/icon.png" width="140"> | **Field-Pilot-theta** | Full-screen matte charcoal military field-pilot dial with 24-hour track, luminous numerals, red Sunday date window, live temperature, battery, and steps. |
 | <img src="aegean-theta/assets/icon.png" width="140"> | **Aegean-theta** | Swiss-inspired analog chronograph with a deep Aegean blue sunburst dial, metallic hour batons, red seconds needle, day/date window, and subdials for live weather, battery, and daily steps. |
-| <img src="scada-theta/assets/icon.png" width="140"> | **SCADA-theta** | Animated industrial power-grid watchface with a live spinning turbine generator, wake-up energy flow surge, analog + digital time, battery & steps gauges, temperature, and date. |
 
 ## Build & Sideload
 
@@ -38,11 +37,11 @@ zeus build      # outputs .zab package to dist/
 
 ## Support
 
-If you like these watchfaces, consider giving this repository a â­ star on GitHub!
+If you like these watchfaces, consider giving this repository a ⭐ star on GitHub!
 
 All watchfaces are 100% free and open source. If you'd like to support future designs, or request a custom watchface design, you can reach out and buy me a coffee here:
 
-â˜• **[https://ko-fi.com/theo79](https://ko-fi.com/theo79)**
+☕ **[https://ko-fi.com/theo79](https://ko-fi.com/theo79)**
 
 projects.theo79@gmail.com
 
