@@ -1,0 +1,52 @@
+﻿{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1144118,
+    "appName": "SCADA-theta",
+    "appType": "watchface",
+    "version": {
+      "code": 1,
+      "name": "1.0.0"
+    },
+    "vender": "theta",
+    "description": "SCADA-theta animated industrial power-grid watch face for Amazfit Bip 6",
+    "icon": "icon.png"
+  },
+  "permissions": [
+    "data:os.device.info",
+    "data:user.hd.step",
+    "device:os.local_storage"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0.0",
+      "target": "3.0.0",
+      "minVersion": "3.0"
+    }
+  },
+  "targets": {
+    "bip6": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "editable": 0,
+          "lockscreen": 0,
+          "hightRefresh": 1
+        }
+      },
+      "platforms": [
+        { "name": "amazfit-bip-6", "deviceSource": 9765120 },
+        { "name": "amazfit-bip-6-w", "deviceSource": 9765121 },
+        { "name": "amazfit-bip-6-v2", "deviceSource": 10158337 }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "SCADA-theta"
+    }
+  },
+  "defaultLanguage": "en-US"
+}
