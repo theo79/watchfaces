@@ -33,11 +33,14 @@ npm install -g @zeppos/zeus-cli
 cd aegean-theta # or field-pilot / modern-digital / zepp-chrono
 zeus preview    # scan QR in Zepp App Developer Mode
 zeus build      # outputs .zab package to dist/
-Support
+```
+
+## Support
+
 If you like these watchfaces, consider giving this repository a ⭐ star on GitHub!
 
 All watchfaces are 100% free and open source. If you'd like to support future designs, or request a custom watchface design, you can reach out and buy me a coffee here:
 
-☕ https://ko-fi.com/theo79
+☕ **[https://ko-fi.com/theo79](https://ko-fi.com/theo79)**
 
 projects.theo79@gmail.com
