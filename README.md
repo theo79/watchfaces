@@ -2,6 +2,8 @@
 
 A collection of free, minimalist, and functional custom watchfaces built for the **Amazfit Bip 6** (Zepp OS 3.0+, 390×450 AMOLED).
 
+**I came up with the design concepts and used Gemini to help bring them to life.**
+
 ## Supported Devices
 
 Built for **Amazfit Bip 6**, and also compatible with other 390×450 Zepp OS square models:
