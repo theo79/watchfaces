@@ -173,7 +173,30 @@ WatchFace({
 
     // Refresh every second for the live clock
     time.onPerMinute(() => updateMetrics())
-    setInterval(() => updateTime(), 1000)
+    let secTimer = null;
+    const startTimer = () => {
+      if (!secTimer) {
+        secTimer = setInterval(() => updateTime(), 1000);
+      }
+    };
+    const stopTimer = () => {
+      if (secTimer) {
+        clearInterval(secTimer);
+        secTimer = null;
+      }
+    };
+    startTimer();
+
+    createWidget(widget.WIDGET_DELEGATE, {
+      resume_call: () => {
+        updateTime();
+        updateMetrics();
+        startTimer();
+      },
+      pause_call: () => {
+        stopTimer();
+      }
+    });
     step.onChange(() => updateMetrics())
     hr.onCurrentChange(() => updateMetrics())
     battery.onChange(() => updateMetrics())

@@ -30,7 +30,6 @@ WatchFace({
         align_h: align.CENTER_H, align_v: align.CENTER_V, text: '0'
       })
     ];
-    // Horizontal split seam across seconds tiles
     createWidget(widget.FILL_RECT, { x: 299, y: 42, w: 32, h: 2, color: SEAM_COLOR });
     createWidget(widget.FILL_RECT, { x: 335, y: 42, w: 32, h: 2, color: SEAM_COLOR });
 
@@ -43,7 +42,6 @@ WatchFace({
         align_h: align.CENTER_H, align_v: align.CENTER_V, text: '0'
       })
     );
-    // Horizontal split seam across each large time tile
     timeX.forEach((tx) => {
       createWidget(widget.FILL_RECT, { x: tx + 4, y: 150, w: 68, h: 3, color: SEAM_COLOR });
     });
@@ -114,10 +112,7 @@ WatchFace({
     const weekDays = ['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT', 'SUN'];
     const months = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
 
-    const formatSteps = (val) => {
-      const s = String(val);
-      return s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
-    };
+    const formatSteps = (val) => String(val).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
 
     const updateTime = () => {
       const hh = String(time.getHours()).padStart(2, '0');
@@ -134,7 +129,6 @@ WatchFace({
     };
 
     const updateStats = () => {
-      // Date row (SAT 26 DEC)
       const wStr = weekDays[(time.getDay() || 1) - 1] || 'MON';
       const dStr = String(time.getDate()).padStart(2, '0');
       const mStr = months[(time.getMonth() || 1) - 1] || 'JAN';
@@ -143,21 +137,17 @@ WatchFace({
         dateTiles[i].setProperty(prop.TEXT, fullDate[i] || ' ');
       }
 
-      // Steps
       const curSteps = step.getCurrent() || 0;
       stepsText.setProperty(prop.TEXT, formatSteps(curSteps));
 
-      // Heart Rate
       const hr = heartRate.getCurrent() || heartRate.getLast();
       hrText.setProperty(prop.TEXT, hr ? String(hr) : '--');
 
-      // Temperature
       const forecast = weather.getForecast();
       if (forecast && forecast.forecastData && forecast.forecastData.data && forecast.forecastData.data.length > 0) {
         tempText.setProperty(prop.TEXT, `${forecast.forecastData.data[0].high}°C`);
       }
 
-      // Battery Bar & Percentage
       const batVal = battery.getCurrent();
       const litCount = Math.round((batVal / 100) * 16);
       for (let i = 0; i < 16; i++) {
@@ -166,11 +156,23 @@ WatchFace({
       batText.setProperty(prop.TEXT, `BAT • ${batVal}%`);
     };
 
-    // Quick battery-friendly wake-up flip tick
+    const startTimer = () => {
+      if (!this.secTimer) {
+        this.secTimer = setInterval(() => updateTime(), 1000);
+      }
+    };
+
+    const stopTimer = () => {
+      if (this.secTimer) {
+        clearInterval(this.secTimer);
+        this.secTimer = null;
+      }
+    };
+
     updateTime();
     updateStats();
+    startTimer();
 
-    this.secTimer = setInterval(() => updateTime(), 1000);
     time.onPerMinute(() => updateStats());
     if (heartRate.onCurrentChange) {
       heartRate.onCurrentChange(() => {
@@ -178,6 +180,18 @@ WatchFace({
         if (hr) hrText.setProperty(prop.TEXT, String(hr));
       });
     }
+
+    // Refresh immediately on wake and pause seconds timer when screen turns off
+    createWidget(widget.WIDGET_DELEGATE, {
+      resume_call: () => {
+        updateTime();
+        updateStats();
+        startTimer();
+      },
+      pause_call: () => {
+        stopTimer();
+      }
+    });
   },
 
   onDestroy() {
