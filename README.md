@@ -23,9 +23,9 @@ Built for **Amazfit Bip 6**, and also compatible with other 390×450 Zepp OS squ
 | <img src="zepp-chrono/assets/icon.png" width="140"> | **Ivory Chrono-theta** | Warm off-white minimalist analog chronograph with charcoal subdials for live temperature, day/date, and daily steps. |
 | <img src="field-pilot/assets/icon.png" width="140"> | **Field-Pilot-theta** | Full-screen matte charcoal military field-pilot dial with 24-hour track, luminous numerals, red Sunday date window, live temperature, battery, and steps. |
 | <img src="aegean-theta/assets/icon.png" width="140"> | **Aegean-theta** | Swiss-inspired analog chronograph with a deep Aegean blue sunburst dial, metallic hour batons, red seconds needle, day/date window, and subdials for live weather, battery, and daily steps. |
-| <img src="docs/previews/solari-theta.webp" alt="Solari-theta split-flap dial" width="140"> | **Solari-theta** | Inspired by airport departure boards, this split-flap display shows time with seconds, day and date, temperature, steps, heart rate, and battery level. |
+| <img src="solari-theta/assets/icon.png" alt="Solari-theta split-flap dial" width="140"> | **[Solari-theta](solari-theta/)** | Inspired by airport departure boards, this split-flap display shows time with seconds, day and date, temperature, steps, heart rate, and battery level. |
 
-Solari-theta is under review for the official Zepp app. Its source files are not yet in this repository.
+Solari-theta is under review for the official Zepp app. The current build targets the Amazfit Bip 6.
 
 ## Build & Sideload
 
@@ -33,7 +33,7 @@ Requires Node.js and `@zeppos/zeus-cli`:
 
 ```bash
 npm install -g @zeppos/zeus-cli
-cd aegean-theta # or field-pilot / modern-digital / zepp-chrono
+cd aegean-theta # or field-pilot / modern-digital / zepp-chrono / solari-theta
 zeus preview    # scan QR in Zepp App Developer Mode
 zeus build      # outputs .zab package to dist/
 ```
