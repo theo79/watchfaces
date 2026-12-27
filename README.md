@@ -28,12 +28,15 @@ A collection of free, minimalist, and functional custom watchfaces for Amazfit w
 | <img src="aegean-theta/assets/icon.png" width="140"> | **Aegean-theta** | Swiss-inspired analog chronograph with a deep Aegean blue sunburst dial, metallic hour batons, red seconds needle, day/date window, and subdials for live weather, battery, and daily steps. |
 | <img src="simple-digital-theta/assets/icon.png" width="140"> | **simple-digital-theta** | Pure-black minimalist digital watch face with oversized tall condensed time, clean top date, and three circular progress gauges for daily steps, battery level, and live weather temperature with low/high range. |
 | <img src="solari-theta/assets/icon.png" alt="Solari-theta split-flap dial" width="140"> | **[Solari-theta (square)](solari-theta/)** | Inspired by airport departure boards, this split-flap display shows time with seconds, day and date, temperature, steps, heart rate, and battery level. |
+| <img src="SolariThetaV2/preview_360x360.png" alt="Round Solari-theta on Balance 2" width="140"> | **[SolariThetaV2](SolariThetaV2/)** | Round 480×480 edition for Amazfit Balance 2 with split-flap time and date, today's forecast high in °C, steps, heart rate and battery level. |
 
 ## Solari-theta for Amazfit Balance 2
 
 The round edition adapts the split-flap departure board design to the Balance 2. Both the original square edition and the round edition have been submitted to Zepp for review.
 
-**Balance 2 owners:** The round edition is not yet available to download here. The [original Solari-theta project](solari-theta/) targets the square Bip 6 display. Please use the build instructions below only for the square models.
+**Balance 2** · [Source and preview instructions](SolariThetaV2/) · [Download v1.0.0 (.zpk)](https://github.com/theo79/watchfaces/raw/refs/heads/main/SolariThetaV2/packages/SolariThetaV2-1.0.0.zpk) · [Zepp bundle (.zab)](https://github.com/theo79/watchfaces/raw/refs/heads/main/SolariThetaV2/packages/SolariThetaV2-1.0.0.zab)
+
+**Square watches** · Use the [original Solari-theta project](solari-theta/).
 
 ## Build & Sideload
 
@@ -41,7 +44,8 @@ Requires Node.js and `@zeppos/zeus-cli`:
 
 ```bash
 npm install -g @zeppos/zeus-cli
-cd aegean-theta # or field-pilot / modern-digital / zepp-chrono / solari-theta
+cd aegean-theta # or field-pilot / modern-digital / zepp-chrono / solari-theta / SolariThetaV2
+zeus login
 zeus preview    # scan QR in Zepp App Developer Mode
 zeus build      # outputs .zab package to dist/
 ```
