@@ -4,7 +4,17 @@ A collection of free, minimalist, and functional custom watchfaces for Amazfit w
 
 ## Supported Devices
 
-**Round display** · The [Solari-theta Balance 2 edition](#solari-theta-for-amazfit-balance-2) is designed for the Amazfit Balance 2.
+**Round displays** · [SolariThetaV2](SolariThetaV2/) is designed for the following 16 Amazfit models.
+
+| Amazfit series | Models |
+| --- | --- |
+| Active | Active Max |
+| Balance | Balance, Balance 2, Balance 2 XT, Balance Ultra, Balance 3, Balance 3 Ti |
+| Cheetah | Cheetah Pro, Cheetah Pro Kelvin Kiptum, Cheetah 2 Ultra |
+| GTR | GTR 3 Pro, GTR 3 Pro Limited Edition, GTR 4 new |
+| T-Rex | T-Rex 3, T-Rex 3 Pro (48mm), T-Rex Ultra 2 |
+
+**Before downloading** · The v1.0.0 files on GitHub target only the Amazfit Balance 2. For other models, check availability in the Zepp app after approval.
 
 **Square displays (390×450)** · The original designs target the Amazfit Bip 6 (Zepp OS 3.0+) and compatible square models.
 
@@ -28,11 +38,11 @@ A collection of free, minimalist, and functional custom watchfaces for Amazfit w
 | <img src="aegean-theta/assets/icon.png" width="140"> | **Aegean-theta** | Swiss-inspired analog chronograph with a deep Aegean blue sunburst dial, metallic hour batons, red seconds needle, day/date window, and subdials for live weather, battery, and daily steps. |
 | <img src="simple-digital-theta/assets/icon.png" width="140"> | **simple-digital-theta** | Pure-black minimalist digital watch face with oversized tall condensed time, clean top date, and three circular progress gauges for daily steps, battery level, and live weather temperature with low/high range. |
 | <img src="solari-theta/assets/icon.png" alt="Solari-theta split-flap dial" width="140"> | **[Solari-theta (square)](solari-theta/)** | Inspired by airport departure boards, this split-flap display shows time with seconds, day and date, temperature, steps, heart rate, and battery level. |
-| <img src="SolariThetaV2/preview_360x360.png" alt="Round Solari-theta on Balance 2" width="140"> | **[SolariThetaV2](SolariThetaV2/)** | Round 480×480 edition for Amazfit Balance 2 with split-flap time and date, today's forecast high in °C, steps, heart rate and battery level. |
+| <img src="SolariThetaV2/preview_360x360.png" alt="Round Solari-theta on Balance 2" width="140"> | **[SolariThetaV2](SolariThetaV2/)** | Round edition with split-flap time and date, today's forecast high in °C, steps, heart rate and battery level. |
 
-## Solari-theta for Amazfit Balance 2
+## Solari-theta downloads
 
-The round edition adapts the split-flap departure board design to the Balance 2. Both the original square edition and the round edition have been submitted to Zepp for review.
+Both the original square edition and the round edition have been submitted to Zepp for review.
 
 **Balance 2** · [Source and preview instructions](SolariThetaV2/) · [Download v1.0.0 (.zpk)](https://github.com/theo79/watchfaces/raw/refs/heads/main/SolariThetaV2/packages/SolariThetaV2-1.0.0.zpk) · [Zepp bundle (.zab)](https://github.com/theo79/watchfaces/raw/refs/heads/main/SolariThetaV2/packages/SolariThetaV2-1.0.0.zab)
 
