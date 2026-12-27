@@ -1,10 +1,13 @@
 # Amazfit Watchfaces
 
-A collection of free, minimalist, and functional custom watchfaces built for the **Amazfit Bip 6** (Zepp OS 3.0+, 390×450 AMOLED).
+A collection of free, minimalist, and functional custom watchfaces for Amazfit watches running Zepp OS.
 
 ## Supported Devices
 
-Built for **Amazfit Bip 6**, and also compatible with other 390×450 Zepp OS square models:
+**Round display** · The [Solari-theta Balance 2 edition](#solari-theta-for-amazfit-balance-2) is designed for the Amazfit Balance 2.
+
+**Square displays (390×450)** · The original designs target the Amazfit Bip 6 (Zepp OS 3.0+) and compatible square models.
+
 - Amazfit Bip 6
 - Amazfit Active
 - Amazfit Active 2 (Square)
@@ -24,9 +27,13 @@ Built for **Amazfit Bip 6**, and also compatible with other 390×450 Zepp OS squ
 | <img src="field-pilot/assets/icon.png" width="140"> | **Field-Pilot-theta** | Full-screen matte charcoal military field-pilot dial with 24-hour track, luminous numerals, red Sunday date window, live temperature, battery, and steps. |
 | <img src="aegean-theta/assets/icon.png" width="140"> | **Aegean-theta** | Swiss-inspired analog chronograph with a deep Aegean blue sunburst dial, metallic hour batons, red seconds needle, day/date window, and subdials for live weather, battery, and daily steps. |
 | <img src="simple-digital-theta/assets/icon.png" width="140"> | **simple-digital-theta** | Pure-black minimalist digital watch face with oversized tall condensed time, clean top date, and three circular progress gauges for daily steps, battery level, and live weather temperature with low/high range. |
-| <img src="solari-theta/assets/icon.png" alt="Solari-theta split-flap dial" width="140"> | **[Solari-theta](solari-theta/)** | Inspired by airport departure boards, this split-flap display shows time with seconds, day and date, temperature, steps, heart rate, and battery level. |
+| <img src="solari-theta/assets/icon.png" alt="Solari-theta split-flap dial" width="140"> | **[Solari-theta (square)](solari-theta/)** | Inspired by airport departure boards, this split-flap display shows time with seconds, day and date, temperature, steps, heart rate, and battery level. |
 
-Solari-theta is under review for the official Zepp app. The current build targets the Amazfit Bip 6.
+## Solari-theta for Amazfit Balance 2
+
+The round edition adapts the split-flap departure board design to the Balance 2. Both the original square edition and the round edition have been submitted to Zepp for review.
+
+**Balance 2 owners:** The round edition is not yet available to download here. The [original Solari-theta project](solari-theta/) targets the square Bip 6 display. Please use the build instructions below only for the square models.
 
 ## Build & Sideload
 
