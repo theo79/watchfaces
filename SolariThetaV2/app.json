@@ -9,7 +9,7 @@
       "name": "1.0.0"
     },
     "vender": "Theta Horology",
-    "description": "SolariThetaV2 mid-century split-flap departure board digital watch face for Amazfit Balance 2 (480x480)",
+    "description": "SolariThetaV2 mid-century split-flap departure board digital watch face for 480x480 round Amazfit watches",
     "icon": "icon.png"
   },
   "permissions": [
@@ -39,7 +39,15 @@
       "platforms": [
         { "name": "amazfit-balance-2", "deviceSource": 9568512 },
         { "name": "amazfit-balance-2-w", "deviceSource": 9568513 },
-        { "name": "amazfit-balance-2-v2", "deviceSource": 9568515 }
+        { "name": "amazfit-balance-2-v2", "deviceSource": 9568515 },
+        { "name": "amazfit-t-rex-3-pro-48mm", "deviceSource": 10551552 },
+        { "name": "amazfit-t-rex-3-pro-48mm-w", "deviceSource": 10551553 },
+        { "name": "amazfit-t-rex-3-pro-48mm-v2", "deviceSource": 10551555 },
+        { "name": "amazfit-t-rex-3", "deviceSource": 8716544 },
+        { "name": "amazfit-t-rex-3-w", "deviceSource": 8716545 },
+        { "name": "amazfit-t-rex-3-v2", "deviceSource": 8716547 },
+        { "name": "amazfit-balance", "deviceSource": 8519937 },
+        { "name": "amazfit-balance-w", "deviceSource": 8519939 }
       ],
       "designWidth": 480
     }
