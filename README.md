@@ -29,6 +29,7 @@ A collection of free, minimalist, and functional custom watchfaces for Amazfit w
 | <img src="simple-digital-theta/assets/icon.png" width="140"> | **simple-digital-theta** | Pure-black minimalist digital watch face with oversized tall condensed time, clean top date, and three circular progress gauges for daily steps, battery level, and live weather temperature with low/high range. |
 | <img src="solari-theta/assets/icon.png" alt="Solari-theta split-flap dial" width="140"> | **[Solari-theta (square)](solari-theta/)** | Inspired by airport departure boards, this split-flap display shows time with seconds, day and date, temperature, steps, heart rate, and battery level. |
 | <img src="SolariThetaV2/preview_360x360.png" alt="Round Solari-theta on Balance 2" width="140"> | **[SolariThetaV2](SolariThetaV2/)** | Round edition with split-flap time and date, today's forecast high in °C, steps, heart rate and battery level. |
+| <img src="elegant-data/assets/icon.png" width="140"> | **Elegant Data** | Full-screen dark analog-digital watchface with brushed silver numerals, orange-copper minute hand, live interactive tap shortcuts (Steps, Weather, Battery), and a built-in pop-up monthly calendar overlay. |
 
 ## Solari-theta downloads
 
